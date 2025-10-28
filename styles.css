@@ -1,0 +1,8 @@
+/* Simple centered layout */
+:root{--btn-bg:#ffffff;--btn-fg:#111}
+html,body{height:100%;margin:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;transition:background-color 300ms ease}
+.center{height:100vh;display:flex;align-items:center;justify-content:center}
+button#colorBtn{padding:16px 22px;border-radius:10px;border:2px solid rgba(0,0,0,0.08);background:var(--btn-bg);color:var(--btn-fg);font-size:16px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.08);transition:transform 120ms ease,box-shadow 120ms ease}
+button#colorBtn:active{transform:translateY(1px);box-shadow:0 4px 12px rgba(0,0,0,0.06)}
+button#colorBtn:focus{outline:3px solid rgba(0,120,255,0.16)}
